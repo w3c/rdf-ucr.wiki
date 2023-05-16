@@ -19,4 +19,4 @@ Quoted triples would be to allow for the validation on the base triples, and sti
 
 The image below shows a pair of gender assignments of Konstantinos Doukas; according to Anna Komnene he was male (presuambly from birth) but according to Michael the Syrian, he was castrated (thus assigned to the eunuch category) sometime during the reign of the emperor Botaneiates.
 
-https://user-images.githubusercontent.com/422052/238136058-006d5ef5-de88-4b04-a138-ee3d3431fc4b.png
+![Konstantinos Doukas gender](https://user-images.githubusercontent.com/422052/238136058-006d5ef5-de88-4b04-a138-ee3d3431fc4b.png)
