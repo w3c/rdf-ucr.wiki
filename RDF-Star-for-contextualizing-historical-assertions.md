@@ -21,8 +21,23 @@ CIDOC-CRM (https://www.cidoc-crm.org/sites/default/files/cidoc_crm_v7.1.2.pdf) i
 Uses of CIDOC-CRM often just use the opaque identifiers to identify classes and properties, e.g., E52 or P140, which can make CIDOC-CRM information hard to read for those who are not immersed in CIDOC-CRM.   Here is a table of some classes and properties from CIDOC-CRM.
 
 <table>
-<tr> <th> ID </th> <th> CIDOC-CRM Description </th> <th> RDFS </th> </tr>
-<tr> <td> TBD </td>
+<tr> <th> ID </th> <th> CIDOC-CRM Name </th> <th> RDFS </th> <th> Domain </th> <th> Range </th></tr>
+<tr> <td>E1</td><td>CRM Entity</td></tr>
+<tr> <td>E7</td><td>Activity</td></tr>
+<tr> <td>E13</td><td>Attribute Assignment</td></tr>
+<tr> <td>E17</td><td>Type Assignment</td></tr>
+<tr> <td>E21</td><td>Person</td></tr>
+<tr> <td>E33</td><td>Linguistic Object</td></tr>
+<td> <td>E39></td><td>Actor</td> </tr>
+<tr> <td>E55</td><td>Type</td><td>rdfs:Class</td></tr>
+<tr> <td>E73</td><td>Information Object</td></tr>
+<tr> <td>P14</td><td>carried out by </td><td></td><td>E7</td><td>E39</td></tr>
+<tr> <td>P17</td><td>was motivated by</td><td></td><td>E7</td><td>E1</td></tr>
+<tr> <td>P42</td><td>assigned</td><td></td><td>E17</td><td>E55</td></tr>
+<tr> <td>P127</td><td>has broader term</td><td>rdfs:subClassOf</td><td>E55</td><td>E55</td></tr>
+<tr> <td>P140</td><td>assigned attribute to</td><td></td><td>E13</td><td>E1</td></tr>
+<tr> <td>P141</td><td>assigned</td><td></td><td>E13</td><td><E1</td></tr>
+<tr> <td>P177</td><td>assigned property of type</td><td></td><td>E13</td><td>E55</td></tr>
 </table>
 
 ### An example RDF graph that shows part of the use case
