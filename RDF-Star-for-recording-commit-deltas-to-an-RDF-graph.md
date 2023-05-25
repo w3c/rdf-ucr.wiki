@@ -66,3 +66,23 @@ The SPARQL query
 r:47a54ae :add <<?x :source b:news-of-the-world >> .
 ```
 would produce two matches and the blank node identifiers produced would be significant.
+
+
+
+### Representing the use case without quoted triples
+
+Without quoted triples the commit deltas would have to use something like RDF reification, as in
+
+```
+
+r:47a54ae a :Commit ; 
+     :graph r:geneology;
+     :time "2002-06-07T09:00:01"^^xsd:dateTime;
+     :add [ rdf:subject [ rdf:subject a:bob; rdf:predicate b:gender; rdf:object b:male ];
+     	    rdf:predicate b:support;
+ 	    rdf:object _:a ],
+...
+```
+
+This is more verbose.  Further, blank nodes representing triples would have to be treated differently from blank nodes in the original triples.
+
