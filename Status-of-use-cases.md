@@ -11,4 +11,9 @@ This page is used to record who is working in which submitted use case.
  <td> https://github.com/w3c/rdf-ucr/issues/13 </td>
  <td> Peter F. Patel-Schneider <td> 
 </tr>
-</table.
+<tr> 
+ <td> https://w3c.github.io/rdf-star/UCR/rdf-star-ucr.html#support-wikidata-wikibase-data-model </td>
+ <td> </td>
+ <td> Peter F. Patel-Schneider <td> 
+</tr>
+</table>
