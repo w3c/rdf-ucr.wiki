@@ -1,4 +1,4 @@
-## RDF-Star for contextualizing historical assertions
+## RDF-star for contextualizing historical assertions
 
 In the RELEVEN project (https://releven.univie.ac.at/) we are developing a data model for recording contextual information about triples, so that users of our datastore can understand who has asserted the information in the triples and what they are basing these assertions on. 
 
