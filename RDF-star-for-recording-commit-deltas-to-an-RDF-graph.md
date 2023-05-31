@@ -1,4 +1,4 @@
-## RDF-Star for recording commit deltas to an RDF graph
+## RDF-star for recording commit deltas to an RDF graph
 
 This use case is based on https://github.com/w3c/rdf-star/issues/29#issuecomment-728334375.
 
