@@ -1,9 +1,9 @@
-This page is used to record who is working submitted use cases
+This page is used to record who is working in which submitted use case.
 
 <table>
 <tr>
- <th> Source </th> 
- <th> Issue </th>
+ <th> Source in RDF-star community group </th> 
+ <th> WG UCR Issue </th>
  <th> Responsible </th>
 </tr>
 <tr>
