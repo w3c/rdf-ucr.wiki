@@ -35,13 +35,14 @@ Here are two events represented using quoted triples.  Events that are current u
 <ex:Paphlagonian_family> rdf:type crm:E74_Group ;
                          rdfs:label "Family of John, Michael, & brothers" .
 
-
-<< ex:Ioannes_68 rdf:type ex:Gender_Male >> crm:P14_carried_out_by <ex:Paphlagonian_family> ;
+<< ex:Ioannes_68 rdf:type ex:Gender_Male >> rdf:type crm:E17_Type_Assignment ;
+                             crm:P14_carried_out_by <ex:Paphlagonian_family> ;
                              crm:P183_ends_before_the_start_of << ex:Ioannes_68 rdf:type ex:Gender_Eunuch >> ;
                              rdfs:label "Birth gender assignment" .
                              
-ex:Ioannes_68 rdf:type ex:Gender_Eunuch {| crm:P14_carried_out_by <ex:Paphlagonian_family> ;
-                                  rdfs:label "Castration gender assignment" .
+ex:Ioannes_68 rdf:type ex:Gender_Eunuch {| rdf:type crm:E17_Type_Assignment ;
+                                  crm:P14_carried_out_by <ex:Paphlagonian_family> ;
+                                  rdfs:label "Castration gender assignment" |} .
 ```
 
 ### Desired behaviour
@@ -86,6 +87,7 @@ ex:Ioannes rdf:type ex:Gender_Eunuch {| crm:P14_carried_out_by <ex:Paphlagonian_
                              crm:P42_assigned <ex:Gender_Male> ;
                              rdfs:label "Birth gender assignment" .
 
+ex:Ioannes_68 rdf:type ex:Gender_Eunuch .
 <ex:Ioannes_68_gender_castration> rdf:type crm:E17_Type_Assignment ;
                                   crm:P14_carried_out_by <ex:Paphlagonian_family> ;
                                   crm:P41_classified <ex:Ioannes_68> ;
@@ -94,3 +96,7 @@ ex:Ioannes rdf:type ex:Gender_Eunuch {| crm:P14_carried_out_by <ex:Paphlagonian_
 ```
 
 Here there is no RDF connection between the events and any gender assignment for Ioannes.   Any connection has to be made outside of RDF.
+
+### Analysis
+
+This is an obvious use for quoted triples where the quoted triple is interpreted semantically, so replacing nodes in quoted triples that have the same denotation results in valid entailments.  There is also the problem of how to handle repeats, i.e., triples that result from two different events.   In the above representation the information from the two events would be attached to the same quoted triple resulting in unwarranted entailments and query results.
