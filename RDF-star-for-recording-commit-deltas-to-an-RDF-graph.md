@@ -11,7 +11,7 @@ r:47e1cf2 a :Commit ;
 
 ### Motivation
 
-There is a need to store commit deltas on RDF graphs, for example to regnerate a previous version of the graph.  Storing the commit deltas as RDF further allows for searching through them using SPARQL, for example to find when triples associated with a node were added or deleted.
+There is a need to store commit deltas on RDF graphs, for example to regenerate a previous version of the graph.  Storing the commit deltas as RDF further allows for searching through them using SPARQL, for example to find when triples associated with a node were added or deleted.
 
 
 ### Need for quoted triples
