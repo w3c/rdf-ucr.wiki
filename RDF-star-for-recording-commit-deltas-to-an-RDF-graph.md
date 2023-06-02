@@ -57,7 +57,7 @@ r:47a54ae :add <<_:a b:source b:news-of-the-world >> .
 ```
 but not
 ```
-r:47a54ae :add <<_:cb:source b:news-of-the-world >> .
+r:47a54ae :add <<_:c b:source b:news-of-the-world >> .
 ```
 and using the second triple as a SPARQL query would produce no matches.
 
@@ -74,7 +74,6 @@ would produce two matches and the blank node identifiers produced would be signi
 Without quoted triples the commit deltas would have to use something like RDF reification, as in
 
 ```
-
 r:47a54ae a :Commit ; 
      :graph r:geneology;
      :time "2002-06-07T09:00:01"^^xsd:dateTime;
