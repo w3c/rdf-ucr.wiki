@@ -13,11 +13,6 @@ r:47e1cf2 a :Commit ;
 
 There is a need to store commit deltas on RDF graphs, for example to regenerate a previous version of the graph.  Storing the commit deltas as RDF further allows for searching through them using SPARQL, for example to find when triples associated with a node were added or deleted.
 
-### Analysis
-
-This is an obvious use of quoted triples, but one in which the identity of blank nodes should be preserved between different graphs.
-
-
 ### Need for quoted triples
 
 Using quoted triples, as opposed to something like reification, allows for simpler and easier recording of the commits and easier searching of them across commmit history using a version of SPARQL that includes quoted triples.
@@ -89,3 +84,6 @@ r:47a54ae a :Commit ;
 
 This is more verbose.  Further, blank nodes representing triples would have to be treated differently from blank nodes in the original triples.
 
+### Analysis
+
+This is an obvious use of quoted triples, but one in which the identity of blank nodes should be preserved between different graphs.
