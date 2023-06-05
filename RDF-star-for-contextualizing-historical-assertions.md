@@ -106,3 +106,12 @@ ex:Michael_Assertion_Dating rdf:type crm:E13_Attribute_Assignment ;
                             crm:P17_was_motivated_by ex:Chronicle_III_5 ;
                             crm:P14_carried_out_by ex:Michael_Syrian .
 ```
+
+
+### Analysis
+
+CIDOC-CRM uses generic relationships on events.
+
+This is not so bad with type assignments, as in https://github.com/w3c/rdf-ucr/issues/14, where the properties are crm:P14_carried_out_by for the agent of an event, crm:P41_classified for the subject of the resulting type statement, and crm:P42_assigned for the class.   But with crm:E13_Attribute_Assignment there is a problem stating the required types of objects of the relevant triples.  The properties used are crm:P140_assigned_attribute_to for the subject of the resulting triple, crm:P141_assigned for the object, crm:P177_assigned_property_of_type for the property.  The range of crm:P140_assigned_attribute_to and crm:P141_assigned for the object are necessarily set broadly because they are used for all sorts of attribute assignments but they should be set more narrowly for subclasses of crm:E13_Attribute_Assignment.
+
+So there should be a way of setting up an ontology so that the object of a crm:P42_assigned triple with subject like ex:Anna_Assertion_B belongs to ex:Gender.  This appears to be what OWL is for (or SHACL if you want constraints) - creating a class for these entities and using, in OWL, a property restriction.
