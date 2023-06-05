@@ -45,3 +45,64 @@ Uses of CIDOC-CRM often just use the opaque identifiers to identify classes and 
 The image below shows a pair of gender assignments of Konstantinos Doukas; according to Anna Komnene he was male (presuambly from birth) but according to Michael the Syrian, he was castrated (thus assigned to the eunuch category) sometime during the reign of the emperor Botaneiates.
 
 ![Konstantinos Doukas gender](https://user-images.githubusercontent.com/422052/238136058-006d5ef5-de88-4b04-a138-ee3d3431fc4b.png)
+
+After modifying the relationship between genders and Gender this becomes:
+```
+ex:Gender rdf:type crm:E55_Type, rdfs:Class .
+
+ex:Gender_Male rdf:type crm:E55_Type, rdfs:Class, ex:Gender ; rdfs:subclassOf E21_Person .
+ex:Gender_Female rdf:type crm:E55_Type, rdfs:Class, ex:Gender ; rdfs:subclassOf E21_Person .
+ex:Gender_Eunuch rdf:type crm:E55_Type, rdfs:Class, ex:Gender ; rdfs:subclassOf E21_Person .
+
+ex:Konstantinos_62 rdf:type crm:E21_Person , ... . # more information about Konstantinos, an historical figure
+
+ex:Reign_of_Botaneiates rdf:type crm:E52_Time-Span ;
+                        crm:P82a_begin_of_the_begin "1078-01-07T00:00:00"^^xsd:dateTime ;
+                        crm:P82b_end_of_the_end "1081-04-01T00:00:00"^^xsd:dateTime .
+
+ex:Anna_Komnene rdf:type crm:E21_Person , ... .# more information about Anna Komnene, an author
+ex:Michael_Syrian rdf:type crm:E21_Person , ... . # more information about Michael the Syrian, an author
+
+ex:Alexiad_VI_8 rdf:type crm:E33_Linguistic_Object , ... . # more information about Alexiad_VI_8
+ex:Chronicle_III_5 rdf:type crm:E33_Linguistic_Object , ... . # more information about Chronicle_III_5
+
+# the type assignment event assigning Konstantinos to type Male
+ex:Gender_Assignment__Male_A rdf:type crm:E17_Type_Assignment . 
+
+# claims about the type assignment
+ex:Anna_Assertion_A rdf:type crm:E13_Attribute_Assignment ;
+                    crm:P140_assigned_attribute_to ex:Gender_Assignment__Male_A ;
+                    crm:P177_assigned_property_of_type crm:P41_classified ;
+                    crm:P141_assigned ex:Konstantinos_62 ;
+                    crm:P17_was_motivated_by ex:Alexiad_VI_8 ;
+                    crm:P14_carried_out_by ex:Anna_Komnene .
+ex:Anna_Assertion_B rdf:type crm:E13_Attribute_Assignment ;
+                    crm:P140_assigned_attribute_to ex:Gender_Assignment__Male_A ;
+                    crm:P177_assigned_property_of_type crm:P42_assigned ;
+                    crm:P141_assigned ex:Gender_Male .
+                    crm:P17_was_motivated_by ex:Alexiad_VI_8 ;
+                    crm:P14_carried_out_by ex:Anna_Komnene .
+
+# the type assignment event assigning Konstantinos to type Eunuch
+ex:Gender_Assignment__Eunuch_A rdf:type crm:E17_Type_Assignment .
+
+# claims about the type assignment
+ex:Michael_Assertion_A rdf:type crm:E13_Attribute_Assignment ;
+                       crm:P140_assigned_attribute_to ex:Gender_Assignment_Eunuch ;
+                       crm:P177_assigned_property_of_type crm:P41_classified ;
+                       crm:P141_assigned ex:Konstantinos_62 ;
+                       crm:P17_was_motivated_by ex:Chronicle_III_5 ;
+                       crm:P14_carried_out_by ex:Michael_Syrian .
+ex:Michael_Assertion_B rdf:type crm:E13_Attribute_Assignment ;
+                       crm:P140_assigned_attribute_to ex:Gender_Assignment_Eunuch ;
+                       crm:P177_assigned_property_of_type crm:P42_assigned ;
+                       crm:P141_assigned ex:Gender_Eunuch ;
+                       crm:P17_was_motivated_by ex:Chronicle_III_5 ;
+                       crm:P14_carried_out_by ex:Michael_Syrian .
+ex:Michael_Assertion_Dating rdf:type crm:E13_Attribute_Assignment ;
+                            crm:P140_assigned_attribute_to ex:Gender_Assignment_Eunuch ;
+                            crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+                            crm:P141_assigned ex:Reign_of_Botaneiates ;
+                            crm:P17_was_motivated_by ex:Chronicle_III_5 ;
+                            crm:P14_carried_out_by ex:Michael_Syrian .
+```
