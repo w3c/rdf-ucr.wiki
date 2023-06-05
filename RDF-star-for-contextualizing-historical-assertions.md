@@ -28,7 +28,7 @@ Uses of CIDOC-CRM often just use the opaque identifiers to identify classes and 
 <tr> <td>E17</td><td>Type Assignment</td></tr>
 <tr> <td>E21</td><td>Person</td></tr>
 <tr> <td>E33</td><td>Linguistic Object</td></tr>
-<td> <td>E39></td><td>Actor</td> </tr>
+<td> <td>E39</td><td>Actor</td> </tr>
 <tr> <td>E55</td><td>Type</td><td>rdfs:Class</td></tr>
 <tr> <td>E73</td><td>Information Object</td></tr>
 <tr> <td>P14</td><td>carried out by </td><td></td><td>E7</td><td>E39</td></tr>
