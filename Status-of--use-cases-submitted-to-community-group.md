@@ -10,7 +10,7 @@ This page is used to record who is working in which submitted use case.
 
 <tr> 
  <td> 1.3.3 </td>
- <td> [https://w3c.github.io/rdf-star/UCR/rdf-star-ucr.html#natural-representation-of-pg-data-in-rdf](https://w3c.github.io/rdf-star/UCR/rdf-star-ucr.html#natural-representation-of-pg-data-in-rdf) </td>
+ <td> https://w3c.github.io/rdf-star/UCR/rdf-star-ucr.html#natural-representation-of-pg-data-in-rdf </td>
  <td> </td>
  <td> Peter F. Patel-Schneider <td> 
 </tr>
