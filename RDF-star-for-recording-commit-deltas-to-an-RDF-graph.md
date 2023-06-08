@@ -70,7 +70,9 @@ would produce two matches and the blank node identifiers produced would be signi
 
 ### Representing the use case without quoted triples
 
-Without quoted triples the commit deltas would have to use something like RDF reification, as in
+#### RDF reification
+
+Without quoted triples the commit deltas could use something like RDF reification, as in
 
 ```
 r:47a54ae a :Commit ; 
@@ -83,6 +85,10 @@ r:47a54ae a :Commit ;
 ```
 
 This is more verbose.  Further, blank nodes representing triples would have to be treated differently from blank nodes in the original triples.
+
+#### Named graphs
+
+It might be possible to use named graphs - a named graph for the deleted triples and a named graph for the added triples.  This has the advantage that there is no need to represent a set of triples inside an RDF graph using either lists or an multi-valued property.  If all the graphs are in the same RDF dataset SPARQL can effectively be used, except that there is still the problem of searching for a specific blank node.  As RDF entailment does not do anything with named graphs, there is no problem with devising a semantics that works correctly for this use case.
 
 ### Analysis
 
