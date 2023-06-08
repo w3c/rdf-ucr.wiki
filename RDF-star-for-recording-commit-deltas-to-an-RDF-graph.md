@@ -52,11 +52,11 @@ r:47a54ae a :Commit ;
 
 The identity of blank nodes is important in this use case, as the added and deleted triples should exactly match triples in the graph.  This implies that a commit graph is in a context where blank nodes in it are shared with the blank nodes in the target graph and that a blank node identifier identifies a particular blank node.  So the above graph entails
 ```
-r:47a54ae :add <<_:a b:source b:news-of-the-world >> .
+r:47a54ae :add <<_:x b:source b:news-of-the-world >> .
 ```
 but not
 ```
-r:47a54ae :add <<_:c b:source b:news-of-the-world >> .
+r:47a54ae :add <<_:xx b:source b:news-of-the-world >> .
 ```
 and using the second triple as a SPARQL query would produce no matches.
 
