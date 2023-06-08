@@ -1,4 +1,5 @@
-This page is used to record who is working in which submitted use case.
+This page is used to record who is working in which submitted use case from 
+https://w3c.github.io/rdf-star/UCR/rdf-star-ucr.html
 
 <table>
 <tr>
