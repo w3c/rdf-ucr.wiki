@@ -2,7 +2,7 @@
 
 From https://github.com/w3c/rdf-star/issues/33
 
-As a KG vendor, we want Stardog customers to have easy to use means to attach properties to edges in their RDF graph or load property graph data with edge properties. Here "easy" specifically means that neither the customer nor the database should have to wreck the data model (and queries) to use any of the workarounds available in plain RDF for that purpose (like the RDF reification). For example, if the customer has :pavel :worksAt :Stardog edge in the data and wants to add ... :since 2011 to it, neither they nor the database should have to transform it into a bunch of different triples like [] rdf:subject :pavel ; rdfs:predicate :worksAt ... (and then also rewrite queries so that ?s :worksAt :Stardog still returns :pavel).
+As a KG vendor, we want Stardog customers to have easy to use means to attach properties to edges in their RDF graph or load property graph data with edge properties. Here "easy" specifically means that neither the customer nor the database should have to wreck the data model (and queries) to use any of the workarounds available in plain RDF for that purpose (like the RDF reification). For example, if the customer has `:pavel :worksAt :Stardog` edge in the data and wants to add `... :since 2011` to it, neither they nor the database should have to transform it into a bunch of different triples like `[] rdf:subject :pavel ; rdfs:predicate :worksAt ...` (and then also rewrite queries so that `?s :worksAt :Stardog` still returns `:pavel`).
 
 Also we want to enable customers to store that annotated statement in any named graph they want so we don't want to use named graphs for representing statement-level metadata.
 
