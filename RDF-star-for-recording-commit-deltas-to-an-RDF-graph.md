@@ -35,17 +35,17 @@ r:47e1cf2 a :Commit ;
 r:47a54ad a :Commit ; 
      :graph r:geneology;
      :time "2002-06-07T09:00:00"^^xsd:dateTime;
-     :add <<a:bob b:gender b:male>> b:certainty 0.1 >>.
+     :add << <<a:bob b:gender b:male>> b:certainty 0.1 >>.
 
 r:47a54ae a :Commit ; 
      :graph r:geneology;
      :time "2002-06-07T09:00:01"^^xsd:dateTime;
-     :add << <<a:bob b:gender b:male>> b:support _:a >> ,
-     	  <<_:a b:source b:news-of-the-world >> , 
-     	  <<_:a b:date "1999-04-01"^^xsd:date >> , 
- 	  << <<a:bob b:gender b:male>> b:support _:b >> ,
-     	  <<_:b b:source b:weekly-world-news >> , 
-     	  <<_:b b:date "2001-08-09"^^xsd:date >> .
+     :add << <<a:bob b:gender b:male>> b:support _:x >> ,
+     	  <<_:x b:source b:news-of-the-world >> , 
+     	  <<_:x b:date "1999-04-01"^^xsd:date >> , 
+ 	  << <<a:bob b:gender b:male>> b:support _:y >> ,
+     	  <<_:y b:source b:weekly-world-news >> , 
+     	  <<_:y b:date "2001-08-09"^^xsd:date >> .
 ```
 
 ### Desired behaviour
