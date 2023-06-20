@@ -64,7 +64,7 @@ SELECT * WHERE {
 A minimal solution does not require quoted triples at all, just a new feature in SPARQL.    But this feature would be useful in CONSTRUCT queries that add provenance information, like
 
 ```
-CONSTRUCT ?personA :friendname ?name {| :source ?sourceOfName }| . WHERE {
+CONSTRUCT ?personA :friendname ?name {| :source ?sourceOfName |} . WHERE {
   ?personA :knows ?personB.
   ?personB :name ?name SOURCE ?sourceOfName .
 }
