@@ -106,12 +106,35 @@ ex:Michael_Assertion_Dating rdf:type crm:E13_Attribute_Assignment ;
                             crm:P17_was_motivated_by ex:Chronicle_III_5 ;
                             crm:P14_carried_out_by ex:Michael_Syrian .
 ```
+#### Role of quoted triples
 
+Quoted triples would be used to replace the claims sections, as follows:
+
+```
+# the type assignment event assigning Konstantinos to type Male
+ex:Gender_Assignment__Male_A rdf:type crm:E17_Type_Assignment ;
+  crm:P41_classified ex:Konstantinos_62 
+    {| star:asserted-by ex:Anna_Komnene ;
+       star:based-on ex:Alexiad_VI_8 |} ;
+  crm:P42_assigned ex:Gender_Male 
+    {| star:asserted-by ex:Anna_Komnene ;
+       star:based-on ex:Alexiad_VI_8 |} .
+
+# the type assignment event assigning Konstantinos to type Eunuch
+ex:Gender_Assignment__Eunuch_A rdf:type crm:E17_Type_Assignment ;
+  crm:P41_classified ex:Konstantinos_62
+    {| star:asserted_by ex:Michael_Syrian ;
+       star:based_on ex:Chronicle_III_5 |} ;
+  crm:P42_assigned ex:Gender_Eunuch 
+    {| star:asserted_by ex:Michael_Syrian ;
+       star:based_on ex:Chronicle_III_5 |} ;
+  crm:P4_has_time-span ex:Reign_of_Botaneiates 
+    {| star:asserted_by ex:Michael_Syrian ;
+       star:based_on ex:Chronicle_III_5 |} .
+```
 
 ### Analysis
 
-CIDOC-CRM uses generic relationships on events.
+If there is a separate assignment for each passage, then there is no problem direction using quoted triples for the asserted_by and based_on triples.  But if there is a single assignment for, for example, the castration of Konstantinos, then there has to be a stand-off entity to represent the assertion so that there is no mixing of multiple sourcing triples.
 
-This is not so bad with type assignments, as in https://github.com/w3c/rdf-ucr/issues/14, where the properties are crm:P14_carried_out_by for the agent of an event, crm:P41_classified for the subject of the resulting type statement, and crm:P42_assigned for the class.   But with crm:E13_Attribute_Assignment there is a problem stating the required types of objects of the relevant triples.  The properties used are crm:P140_assigned_attribute_to for the subject of the resulting triple, crm:P141_assigned for the object, crm:P177_assigned_property_of_type for the property.  The range of crm:P140_assigned_attribute_to and crm:P141_assigned for the object are necessarily set broadly because they are used for all sorts of attribute assignments but they should be set more narrowly for subclasses of crm:E13_Attribute_Assignment.
-
-So there should be a way of setting up an ontology so that the object of a crm:P42_assigned triple with subject like ex:Anna_Assertion_B belongs to ex:Gender.  This appears to be what OWL is for (or SHACL if you want constraints) - creating a class for these entities and using, in OWL, a property restriction.
+It is still unclear whether the form of IRIs and literals is important.
