@@ -88,19 +88,19 @@ ex:Gender_Assignment__Eunuch_A rdf:type crm:E17_Type_Assignment .
 
 # claims about the type assignment
 ex:Michael_Assertion_A rdf:type crm:E13_Attribute_Assignment ;
-                       crm:P140_assigned_attribute_to ex:Gender_Assignment_Eunuch ;
+                       crm:P140_assigned_attribute_to ex:Gender_Assignment__Eunuch_A ;
                        crm:P177_assigned_property_of_type crm:P41_classified ;
                        crm:P141_assigned ex:Konstantinos_62 ;
                        crm:P17_was_motivated_by ex:Chronicle_III_5 ;
                        crm:P14_carried_out_by ex:Michael_Syrian .
 ex:Michael_Assertion_B rdf:type crm:E13_Attribute_Assignment ;
-                       crm:P140_assigned_attribute_to ex:Gender_Assignment_Eunuch ;
+                       crm:P140_assigned_attribute_to ex:Gender_Assignment__Eunuch_A ;
                        crm:P177_assigned_property_of_type crm:P42_assigned ;
                        crm:P141_assigned ex:Gender_Eunuch ;
                        crm:P17_was_motivated_by ex:Chronicle_III_5 ;
                        crm:P14_carried_out_by ex:Michael_Syrian .
 ex:Michael_Assertion_Dating rdf:type crm:E13_Attribute_Assignment ;
-                            crm:P140_assigned_attribute_to ex:Gender_Assignment_Eunuch ;
+                            crm:P140_assigned_attribute_to ex:Gender_Assignment__Eunuch_A ;
                             crm:P177_assigned_property_of_type crm:P4_has_time-span ;
                             crm:P141_assigned ex:Reign_of_Botaneiates ;
                             crm:P17_was_motivated_by ex:Chronicle_III_5 ;
