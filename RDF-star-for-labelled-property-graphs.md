@@ -64,3 +64,7 @@ there is no match for
 :a :b ?x {| :d ?y ; :e ?z |} .
 ```
 but there is in RDF-star.
+
+### Analysis
+
+Labelled property graphs do not store the string version of literals, instead using an internal normalized form, so literals are treated transparently.  Labelled property graphs have no way of asserting equality between nodes, so it is unclear whether IRIs should be treated transparently or opaquely.  Labelled property graphs can have multiple edges with the same start node, end node, and relationship type so unique quoted triples cannot be used directly.
