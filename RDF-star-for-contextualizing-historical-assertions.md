@@ -137,4 +137,4 @@ ex:Gender_Assignment__Eunuch_A rdf:type crm:E17_Type_Assignment ;
 
 If there is a separate assignment for each passage, then there is no problem direction using quoted triples for the asserted_by and based_on triples.  But if there is a single assignment for, for example, the castration of Konstantinos, then there has to be a stand-off entity to represent the assertion so that there is no mixing of multiple sourcing triples.
 
-It is still unclear whether the form of IRIs and literals is important.
+The form of literals is not important.   As there is only one IRI for each object, it does not matter whether the form of IRIs is important.
