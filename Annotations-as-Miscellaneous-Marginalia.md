@@ -6,7 +6,7 @@ These are cases where the line between facts of facts ("platonic triples") and "
 
 The DCMI has explored various uses of `rdf:value` were tested as a means of qualification for resources which were "more than just strings". See [Expressing Dublin Core™ metadata using the Resource Description Framework](https://www.dublincore.org/specifications/dublin-core/dc-rdf/) from 2008 for examples.
 
-The common practice tough, is still of [Using Dublin Core Qualifiers](https://www.dublincore.org/specifications/dublin-core/usageguide/qualifiers/) &mdash; that is, specific subproperties being more precise in meaning (such as `dct:issued` over just `dct:date`, or `dct:creator` over `dct:contributor`).
+The common practice though, is still of [Using Dublin Core Qualifiers](https://www.dublincore.org/specifications/dublin-core/usageguide/qualifiers/) &mdash; that is, specific subproperties being more precise in meaning (such as `dct:issued` over just `dct:date`, or `dct:creator` over `dct:contributor`).
 
 In linked library metadata, and in general, it is also common practice to combine multiple vocabularies, such as SKOS, FOAF and BIBO application specific, more fine-grained properties.
 
