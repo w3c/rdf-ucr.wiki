@@ -1,4 +1,4 @@
-# Describing a Union of Changes to a Named Graph
+## Describing a Union of Changes to a Named Graph
 
 This is about a "[blame](https://git-scm.com/docs/git-blame)" view of the version history of a metadata record. Each version is a distinct named graph, and a union of their triples, annotated with source graphs, represent the blame view.
 
@@ -58,3 +58,34 @@ _:stmt4 rdf:subject _:stmt3 ;
 _:stmt4 :statedIn <data?version=2> .
 ```
 This use case, along with details pertaining to JSON-LD, is described in more detail in https://github.com/json-ld/json-ld-star/issues/45.
+
+
+### Analysis
+
+One difference between the RDF-star representations and the reification versions is that there is only one quoted triple with the same subject, object, and predicate.  So in reification one can write
+
+[] rdf:subject <7d5d0d651caa> ;
+  rdf:predicate rdf:type ;
+  rdf:object :Text ;
+  :statedIn <data?version=2> ;
+  :from <foo> .
+
+[] rdf:subject <7d5d0d651caa> ;
+  rdf:predicate rdf:type ;
+  rdf:object :Text ;
+  :statedIn <data?version=1> .
+  :from <bar> .
+
+and not have conflation of the links on the two statings.  With quoted triples there needs to be separate stating objects, as in
+
+<< <7d5d0d651caa> rdf:type Text >>
+   :occurence [ rdf:type :stating,
+   	        :statedIn <data?version=2> ;
+   	    	:from <foo> ] ;
+   :occurence [ rdf:type :stating,
+   	      	:statedIn <data?version=1> ;
+ 		:from <bar> ] .
+
+So the succintness different is not as great as shown above and does not remove the need for blank nodes (or generated IRIs).
+
+The other difference has to do with transparency.   The RDF reification version is transparent but simulates a kind of opacity by having different reifications of the same triple.  The quoted triple version has the opacity of the underlying semantics of quoted triples.   Whether this is benefit depends on what transparency is wanted in the use case.
