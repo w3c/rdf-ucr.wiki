@@ -1,4 +1,4 @@
-# Annotations as Miscellaneous Marginalia
+## Annotations as Miscellaneous Marginalia
 
 Data in library records is sometimes unstructured or of unknown origin. Some of this is superfluous legacy data, or has lost its differentiating value, but when it cannot be evaluated and cleaned up as noise, we prefer to keep them. They may contain hints about the source of a fact, the quality of that, or clarifying notes signifying intent better than a vocabulary term was able to represent.
 
@@ -59,7 +59,7 @@ Thus, we consider RDF-star annotations *interesting* here, as a means for adding
 
 Much pragmatic guidance might be needed here for usage patterns to stay sound and not diverge too much for interoperability, or even general legibility, to be maintained.
 
-## PROV-O Qualification versus RDF-star Annotation
+### PROV-O Qualification versus RDF-star Annotation
 
 Here is another example, taken directly from the [PROV-O examples](https://www.w3.org/TR/prov-o/#narrative-example-simple-1).
 
@@ -139,3 +139,23 @@ Depending on final semantics, we probably need an indirection to the event itsel
 It is also possible to define indirect property axioms in some utility ontology, e.g. `q:qualifiedSubject owl:propertyChainAxiom (ex:occurrenceOf rdf:subject)`, (along with perhaps `q:qualifiedPredicate`, `q:qualifiedObject`), to use an annotation to talk about what the constituents of a "crude" triple was "actually" about. To qualify "in the margins". (The assumption here would be for unstar predicates to be inferred, and that these are all `owl:FunctionalProperty` (and specializations of the plain old RDF reification properties), so that two "flat" statements about its subject can be inferred to be about the same entity.)
 
 This means that an implicit, flat pair of "too simple" facts, e.g. "creator A and created 1" and "creator B and created 2", while impossible to group together (due to the missing "occurrence"), still imply "occurrence/creator" and "occurrence/created". (This is reminiscent of punning (cf. [Jeni Tennison](http://www.jenitennison.com/2012/05/11/using-punning-to-answer-httprange-14.html)) to determine the actual subject, but hopefully avoids some "muddy" ambiguity.)
+
+### Analysis
+
+It appears that an issue here is what to attach extra information (annotations) to.   In many cases, attaching the extra information directly to (or maybe even indirectly to) a triple is not correct because the triple is not what is being annotated.  Instead there is something else, like an event, that should be annotated.
+
+So what is needed is some way of expressing events in RDF.  But nodes fill this need directly.  A node is something in the world that is related to other things in the world.   For example, nodes can represent events, with information about the event being represented as links to other nodes.
+
+There are still several problems that need to be overcome.
+
+One problem is using several independent links to represent a relationship with several components.  But this is a general problem with a general solution - create a node that represents the relationship and attach the links to it.
+
+Another problem is annotations that appear to override the meaning of links or nodes.  Again, this is a general problem but this time without a general solution, or indeed maybe any solution within the strict confines of RDF(S).  As quoted triples provide a simpler way of attaching modal information to facts, annotations increase the visibility of this shortcoming of RDF(S).
+
+A third problem is that it is often convenient to directly annotate triples, as sort of a short-hand for a more correct but more complex representation.  The issue is how to permit this kind of short-hand without making it difficult to switch over to a better representation.  The ideal solution, of course, would be to allow both representations to exist simultaneously and not have to worry about which one was used when retrieving information.   Unfortunately, RDF is not sufficiently powerful to support the ideal situation and not even powerful enough to support one-way switching from the simple representation to the better one when required.
+
+### Summary
+
+RDF allows for both simplistic and complex representation.  As quoted triples are mostly on the simplistic side they expand the number of ways that representations can change as more sophistication is required.  RDF does not provide support for switching from simplistic to complex representations and quoted triples expose more of this shortcoming.
+
+It is unclear what, if any, opacity is best for this use case.
