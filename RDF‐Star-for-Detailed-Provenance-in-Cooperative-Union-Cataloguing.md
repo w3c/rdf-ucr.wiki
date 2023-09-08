@@ -1,4 +1,4 @@
-# Detailed Provenance in Cooperative Union Cataloguing
+## Detailed Provenance in Cooperative Union Cataloguing
 
 This is a set of use cases based on needs for descriptive metadata in the [cooperative union catalogue](https://libris.kb.se/katalogisering/) that the National Library of Sweden is the steward of, comprising roughly 15 M records of descriptions of bibliographic resources (books (both fiction and non-fiction), music, posters, maps, archival collections, newspapers, academic journals, teaching materials and some [ephemera](https://en.wikipedia.org/wiki/Ephemera)), with about 50 M library holdings thereof and 40 K authority data (mainly agents and subject headings).
 
@@ -21,9 +21,9 @@ Here follows a number of simplified examples illustrating the sometimes overlapp
 
 ----
 
-## Combining data from different sources, tracking provenance per fact
+### Combining data from different sources, tracking provenance per fact
 
-### Assigning sources and selecting truths
+#### Assigning sources and selecting truths
 
 To assert that a person has a certain death date, and to annotate a reference to source. This is crucial for publishing their copyrighted material after a legally defined period of time. We also need to ensure that it is clear whom we've chosen to believe is the source of both of these statements (the death date and the claim of source of the death date).
 
@@ -33,7 +33,7 @@ To assert that a person has a certain death date, and to annotate a reference to
 << <p1> :deathDate "1902" >> :source <book/x> .
 ```
 
-### Wikidata example
+#### Wikidata example
 
 We're looking at Wikidata as a source of at least *suggested* data. As Wikidata came about before RDF-star was under way, it's current RDF representation is apparently a specialization of RDF reification. This can be mapped to RDF-star though:
 ```turtle
@@ -57,9 +57,9 @@ We're looking at Wikidata as a source of at least *suggested* data. As Wikidata 
 
 ----
 
-## Manage Classification Metadata
+### Manage Classification Metadata
 
-### Automatic classification
+#### Automatic classification
 ```turtle
 <introduction-to-physics> a :Text ;
     bf:classification <literature-education-physics> {|
@@ -69,7 +69,7 @@ We're looking at Wikidata as a source of at least *suggested* data. As Wikidata 
 ```
 (Also see <https://github.com/json-ld/json-ld-star/issues/27#issuecomment-1445115968>) for an exemplification of why annotations are needed to prevent an anti-pattern of identity conflation where the object is conflated with the act of assignment.)
 
-### Automatic suggestion
+#### Automatic suggestion
 ```turtle
 <introduction-to-physics> a :Text .
 << <introduction-to-physics> bf:classification <literature-education-physics> >>
@@ -77,7 +77,7 @@ We're looking at Wikidata as a source of at least *suggested* data. As Wikidata 
   dc:date "2023-05-20T08:44:06Z"^^xsd:dateTime .
 ```
 
-### Disputed assignment
+#### Disputed assignment
 
 ```turtle
 <introduction-to-physics> a :Text ;
@@ -96,11 +96,11 @@ We're looking at Wikidata as a source of at least *suggested* data. As Wikidata 
 
 ----
 
-## Metadata Discussions
+### Metadata Discussions
 
 Talking about descriptions, in whole or part, including suggestions and redactions.
 
-### Challenged metadata
+#### Challenged metadata
 
 Claims about the type of a resource:
 ```turtle
@@ -123,7 +123,7 @@ wd:Q7835 a wikibase:Item ;
 
 ----
 
-## Assigning source of a stated "usage or access policy" for a resource
+### Assigning source of a stated "usage or access policy" for a resource
 
 The specific use case is to provide a source reference for the given usage and access policy (rights for viewing, sharing or re-using).
 
@@ -166,3 +166,16 @@ Reification (duplicates predicate and object):
     :sourceConsulted <unit-in-archive>
   ] .
 ```
+
+
+### Analysis
+
+This is a provenace use case.  When multiple sources and multiple recorders are involved provenance becomes more central and the veracity of statements also comes into question.
+
+The transparency of literals and IRIs has yet to be determined.
+
+The provenance examples suffer from using two independent links to create a single relationship.
+
+
+
+
