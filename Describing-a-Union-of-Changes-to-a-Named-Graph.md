@@ -64,6 +64,7 @@ This use case, along with details pertaining to JSON-LD, is described in more de
 
 One difference between the RDF-star representations and the reification versions is that there is only one quoted triple with the same subject, object, and predicate.  So in reification one can write
 
+<pre>
 [] rdf:subject <7d5d0d651caa> ;
   rdf:predicate rdf:type ;
   rdf:object :Text ;
@@ -75,9 +76,11 @@ One difference between the RDF-star representations and the reification versions
   rdf:object :Text ;
   :statedIn <data?version=1> .
   :from <bar> .
+</pre> 
 
 and not have conflation of the links on the two statings.  With quoted triples there needs to be separate stating objects, as in
 
+<pre>
 << <7d5d0d651caa> rdf:type Text >>
    :occurence [ rdf:type :stating,
    	        :statedIn <data?version=2> ;
@@ -85,6 +88,7 @@ and not have conflation of the links on the two statings.  With quoted triples t
    :occurence [ rdf:type :stating,
    	      	:statedIn <data?version=1> ;
  		:from <bar> ] .
+</pre>
 
 So the succintness different is not as great as shown above and does not remove the need for blank nodes (or generated IRIs).
 
