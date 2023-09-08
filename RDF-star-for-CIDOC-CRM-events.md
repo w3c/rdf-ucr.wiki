@@ -149,6 +149,6 @@ ex:Ioannes_68 rdf:type ex:Gender_Eunuch .
 
 Here there is no RDF connection between the events and any gender assignment for Ioannes.   Any connection has to be made outside of RDF.
 
-#### Analysis
+### Analysis
 
 This is an obvious use for quoted triples where the quoted triple is interpreted semantically, so replacing nodes in quoted triples that have the same denotation results in valid entailments.  There is also the problem of how to handle repeats, i.e., triples that result from two different events.   In the naive representation above the information from the two events would be attached to the same quoted triple resulting in unwarranted entailments and query results, so the triple cannot directly be the event.  Instead there has to be a separate event that is linked to the triple.
