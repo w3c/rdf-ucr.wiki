@@ -15,7 +15,8 @@ r:47e1cf2 a :Commit ;
 ```
 
 Implications
-: This use case requires complete opaqueness, including for blank nodes, as blank nodes in the commit deltas refer to specific blank nodes in a graph.
+: This use case requires complete opaqueness, including for blank nodes, as blank nodes in the commit deltas refer to specific blank nodes in a graph.  There does not appear to be a need for multiple occurrences of the same triple.
+
 
 ### [RDF-star for CIDOC-CRM events](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-CIDOC-CRM-events)
 
@@ -31,7 +32,8 @@ Example
 ```
 
 Implications
-: Events are semantic entities so this use case requires complete transparency.  There can be two events with the same base triple, so unique quoted triples cannot be used directly.
+: Events are semantic entities so this use case requires complete transparency.  There can be two events with the same base triple, so unique quoted triples cannot be used directly, requiring occurrences of triples to be used instead.
+
 
 ### [RDF star for labelled property graphs](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-labelled-property-graphs)
 
@@ -45,7 +47,8 @@ Example - not captured correctly as labelled property graphs are multi-graphs.
 ```
 
 Implications
-: Labelled property graphs do not store the string version of literals so literals are treated transparently.  Labelled property graphs can have multiple edges with the same start node, end node, and relationship type so unique quoted triples cannot be used directly.
+: Labelled property graphs do not store the string version of literals so literals are treated transparently.  Labelled property graphs can have multiple edges with the same start node, end node, and relationship type so unique quoted triples cannot be used directly, requiring occurrences of triples to be used instead.
+
 
 ### [Capturing-triple-origin-in-SPARQL-star](https://github.com/w3c/rdf-ucr/wiki/Capturing-triple-origin-in-SPARQL-star)
 
@@ -61,6 +64,7 @@ Example of results for a federated SPARQL query
 Implications
 : This use case is about adding a new feature to SPARQL capturing source information, although CONSTRUCT queries using source information are naturally captured as annotations on triples.
 
+
 ### [RDF star for explanation and provenance in biological data](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-explanation-and-provenance-in-biological-data)
 
 Status
@@ -75,7 +79,7 @@ Example
 ```
 
 Implications
-: This is a provenance-like use case but one that asks for transparent treatment of quoted triples. It thus goes against the characterization of provenance as needing a semi-opaque treatment of quoted triples.
+: This is a provenance-like use case but one that asks for transparent treatment of quoted triples. It thus goes against the characterization of provenance as needing a semi-opaque treatment of quoted triples.  It is unclear whether provenance can be place directly on triples or whether there is a need for something like occurrences of triples.
 
 
 ### [RDF-star for Wikidata](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Wikidata)
@@ -94,7 +98,7 @@ _:s1 a wikibase:Statement  ;
 ```
 
 Implications
-: Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.
+: Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.  Wikidata allows multiple statements with the same subject, predicate, and object so information will be associated with occurrences of triples. 
 
 ### [RDF‐star for Artsdata.ca](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Artsdata.ca)
 
