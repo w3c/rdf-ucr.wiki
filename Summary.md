@@ -60,3 +60,19 @@ Example of results for a federated SPARQL query
 
 Implications
 : This use case is about adding a new feature to SPARQL capturing source information, although CONSTRUCT queries using source information are naturally captured as annotations on triples.
+
+### [RDF star for explanation and provenance in biological data](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-explanation-and-provenance-in-biological-data)
+
+Status
+: Ready for consideration by working group
+
+Example
+```
+<Q14739#SIP9E6E0C5B850FBF4F> up:fullName "3-beta-hydroxysterol Delta (14)-reductase"
+  {| up:attribution [ up:manual true ;
+     		      up:evidence ECO:0000303 ;
+ 		      up:source citation:16784888 ] |} .
+```
+
+Implications
+: This is a provenance-like use case but one that asks for transparent treatment of quoted triples. It thus goes against the characterization of provenance as needing a semi-opaque treatment of quoted triples.
