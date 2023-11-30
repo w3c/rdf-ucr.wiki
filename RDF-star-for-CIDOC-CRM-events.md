@@ -1,6 +1,6 @@
 ## RDF-star for CIDOC-CRM events
 
-This use case partly comes from https://github.com/w3c/rdf-ucr/issues/12#issuecomment-1563856312
+This use case partly comes from https://github.com/w3c/rdf-ucr/issues/12#issuecomment-1563856312 via https://github.com/w3c/rdf-ucr/issues/14
 
 It is similar to https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-contextualizing-historical-assertions
 
