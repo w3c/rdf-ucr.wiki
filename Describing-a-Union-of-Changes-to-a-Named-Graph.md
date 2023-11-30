@@ -1,6 +1,6 @@
 ## Describing a Union of Changes to a Named Graph
 
-This is a clean version of part of https://github.com/w3c/rdf-ucr/issues/23
+This is a clean version of https://github.com/w3c/rdf-ucr/issues/23#issuecomment-1712809669
 
 This is about a "[blame](https://git-scm.com/docs/git-blame)" view of the version history of a metadata record. Each version is a distinct named graph, and a union of their triples, annotated with source graphs, represent the blame view.
 
