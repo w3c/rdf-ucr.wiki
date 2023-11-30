@@ -1,7 +1,3 @@
-## Complete use cases
-
-
-
 ### [RDF star for recording commit deltas to an RDF graph](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-recording-commit-deltas-to-an-RDF-graph)
 
 Status
