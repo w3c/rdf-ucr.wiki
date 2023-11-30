@@ -95,3 +95,12 @@ _:s1 a wikibase:Statement  ;
 
 Implications
 : Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.
+
+### [RDF‐star for Artsdata.ca](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Artsdata.ca)
+
+Status
+: In progress
+
+Example
+
+Implications
