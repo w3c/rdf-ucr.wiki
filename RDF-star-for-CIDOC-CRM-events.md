@@ -92,7 +92,7 @@ To fix this problem requires creating events that are separate from the triple t
 ex:Ioannes_68 rdf:type ex:Gender_Eunuch 
 
 [] rdf:type crm:E17_Type_Assignment ;
-   crms:effect << ex:Ioannes_68 rdf:type ex:Gender_Eunuch >> 
+   crms:effect << ex:Ioannes_68 rdf:type ex:Gender_Eunuch >> ;
    crm:P14_carried_out_by <ex:Paphlagonian_family> ;
    rdfs:label "Castration gender assignment" |} .
 
