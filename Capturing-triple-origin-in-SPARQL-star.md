@@ -1,6 +1,6 @@
 ## Capturing triple origin in SPARQL-star
 
-[This use case wiki page corresponds to https://github.com/w3c/rdf-ucr/issues/18 but there is a newer wiki page for the use case.  This wiki page may be deleted in the future.]
+This use case wiki page corresponds to https://github.com/w3c/rdf-ucr/issues/18.
 
 When executing a Federated SPARQL Query (i.e., a query across multiple SPARQL endpoints), users may want to know which sources contributed to which query results.
 
