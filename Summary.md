@@ -7,6 +7,13 @@
 Status
 : Ready for consideration by working group
 
+Example
+```
+r:47e1cf2 a :Commit ; 
+     :delete <<:bob :age 23>> ;
+     :add <<:bob :age 24>>, <<:bob :friend _:f >>, << _:f :age 22 >> .
+```
+
 Implications
 : This use case requires complete opaqueness, including for blank nodes, as blank nodes in the commit deltas refer to specific blank nodes in a graph.
 
@@ -14,6 +21,14 @@ Implications
 
 Status
 : Ready for consideration by working group
+
+Example
+```
+[] rdf:type crm:E17_Type_Assignment ;
+   crms:effect << ex:Ioannes_68 rdf:type ex:Gender_Eunuch >> ;
+   crm:P14_carried_out_by <ex:Paphlagonian_family> ;
+   rdfs:label "Castration gender assignment" |} .
+```
 
 Implications
 : Events are semantic entities so this use case requires complete transparency.  There can be two events with the same base triple, so unique quoted triples cannot be used directly.
@@ -23,6 +38,12 @@ Implications
 Status
 : Ready for consideration by working group
 
+Example - not captured correctly as labelled property graphs are multi-graphs.
+```
+:a :b :c {| :d 1 |} .
+:a :b :c {| :e 1 |} .
+```
+
 Implications
 : Labelled property graphs do not store the string version of literals so literals are treated transparently.  Labelled property graphs can have multiple edges with the same start node, end node, and relationship type so unique quoted triples cannot be used directly.
 
@@ -30,6 +51,12 @@ Implications
 
 Status
 : Ready for consideration by working group
+
+Example of results for a federated SPARQL query
+| personA | personB | name | sourceOfName
+|---------|---------|-------|------------|
+| :Alice | :Bob | "Bob" | http://example.org/endpoint2/sparql |
+| :Bob | :Alice | "Alice" | http://example.org/endpoint1/sparql |
 
 Implications
 : This use case is about adding a new feature to SPARQL capturing source information, although CONSTRUCT queries using source information are naturally captured as annotations on triples.
