@@ -40,13 +40,15 @@ There are other constructs in Wikidata, such as some-value snaks and no-value sn
 
 So the above information can be represented as:
 ```turtle
-<< wd:USA wd:president wd:JoeBiden >>  a wikibase:Statement  ;
+_:s1 a wikibase:Statement  ;
+     rdfstar:occurence_of << wd:USA wd:president wd:JoeBiden >> ;
      wikibase:rank wikibase:PreferredRank ;
      wd:start_date "2021-01-20"^^xsd:dateTime ;
      wd:predecessor wd:DonaldTrump ;
      prov:wasDerivedFrom wdref:a_reference , wdref:an_other_reference .
 
-<< wd:USA wd:president wd:DonaldTrump >>  a wikibase:Statement  ;
+_:s2 a wikibase:Statement  ;
+     rdfstar:occurence_of << wd:USA wd:president wd:DonaldTrump >> ;
      wikibase:rank wikibase:NormalRank ;
      wd:start_date "2017-01-20"^^xsd:dateTime ;
      wd:start_date "2021-01-20"^^xsd:dateTime .
