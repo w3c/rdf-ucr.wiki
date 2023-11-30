@@ -1,6 +1,6 @@
 ## RDF-star for contextualizing historical assertions
 
-From https://github.com/w3c/rdf-ucr/issues/12
+From https://github.com/w3c/rdf-ucr/issues/12 but https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-CIDOC-CRM-events has more development of the use case.
 
 The RELEVEN project (https://releven.univie.ac.at/) is developing a data model for recording contextual information about triples, so that users can understand who has asserted the information in the triples and what they are basing these assertions on. 
 
