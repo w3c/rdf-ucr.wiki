@@ -1,5 +1,6 @@
 ## RDF-star for recording commit deltas to an RDF graph
 
+From https://github.com/w3c/rdf-ucr/issues/13
 This use case is based on https://github.com/w3c/rdf-star/issues/29#issuecomment-728334375.
 
 When recording commit deltas it is useful to have the deltas be quoted triples, as in
