@@ -76,3 +76,22 @@ Example
 
 Implications
 : This is a provenance-like use case but one that asks for transparent treatment of quoted triples. It thus goes against the characterization of provenance as needing a semi-opaque treatment of quoted triples.
+
+
+### [RDF-star for Wikidata](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Wikidata)
+
+Status
+: Ready for consideration by working group
+
+Example
+```
+_:s1 a wikibase:Statement  ;
+     rdfstar:occurence_of << wd:USA wd:president wd:JoeBiden >> ;
+     wikibase:rank wikibase:PreferredRank ;
+     wd:start_date "2021-01-20"^^xsd:dateTime ;
+     wd:predecessor wd:DonaldTrump ;
+     prov:wasDerivedFrom wdref:a_reference .
+```
+
+Implications
+: Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.
