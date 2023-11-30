@@ -104,3 +104,15 @@ Status
 Example
 
 Implications
+:
+
+
+### [Describing a Union of Changes to a Named Graph](https://github.com/w3c/rdf-ucr/wiki/Describing-a-Union-of-Changes-to-a-Named-Graph)
+
+Status
+: In progress
+
+Example
+
+Implications
+:
