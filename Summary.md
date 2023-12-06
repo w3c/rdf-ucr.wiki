@@ -134,6 +134,30 @@ Implications
 : Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.  Wikidata allows multiple statements with the same subject, predicate, and object so information will be associated with occurrences of triples. 
 
 
+### [RDF‐star for Detailed Provenance in Cooperative Union Cataloguing](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Detailed-Provenance-in-Cooperative-Union-Cataloguing)
+
+Status
+: Ready for consideration by working group
+
+Example
+
+```
+<introduction-to-physics> a :Text ;
+  bf:classification <literature-education-physics> .
+<< <literature-education-astrology> bf:assigner <annif> >> rdfs:comment "Not correct." .
+<literature-education-physics> a :Topic ;
+  dc:creator <education-consortium> ;
+  dc:created "2023-05-20T08:44:06Z" .
+<introduction-to-physics> a :Text ;
+  bf:classification <literature-education-physics> {| bf:assigner <annif> ;
+      dc:date "2023-05-20T08:44:06Z" |} .
+```
+
+Implications
+
+: This is a provenace use case.  When multiple sources and multiple recorders are involved provenance becomes more central and the veracity of statements also comes into question.  The transparency of literals and IRIs has yet to be determined.The provenance examples suffer from using two independent links to create a single relationship.
+
+
 ### [Describing a Union of Changes to a Named Graph](https://github.com/w3c/rdf-ucr/wiki/Describing-a-Union-of-Changes-to-a-Named-Graph)
 
 Status
