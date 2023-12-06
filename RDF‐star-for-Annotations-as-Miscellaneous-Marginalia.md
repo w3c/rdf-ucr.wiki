@@ -1,5 +1,7 @@
 ## Annotations as Miscellaneous Marginalia
 
+This use case comes from part of https://github.com/w3c/rdf-ucr/issues/23
+
 Data in library records is sometimes unstructured or of unknown origin. Some of this is superfluous legacy data, or has lost its differentiating value, but when it cannot be evaluated and cleaned up as noise, we prefer to keep them. They may contain hints about the source of a fact, the quality of that, or clarifying notes signifying intent better than a vocabulary term was able to represent.
 
 These are cases where the line between facts of facts ("platonic triples") and "qualification" is blurred (rather than between facts and occurrences; which is more about a fact and its provenance(s)).
