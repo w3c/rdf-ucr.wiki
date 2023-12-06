@@ -73,4 +73,4 @@ adr:Event1  a schema:Event ;
 
 ### Analysis
 
-This is another provenance use case.
+This is another provenance use case.  It is unclear what version of transparency is desired and whether occurrences are needed.
