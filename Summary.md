@@ -103,7 +103,9 @@ Status
 
 Example
 
+```
 <print> bibo:isbn "123" {| q:occurrence [ bf:status st:invalid ] ; bf:source [ :backCoverOf <print> ] |} .
+```
 
 Implications
 : Some of this use case can be handled by creating occurrences of triples as a place to put annotations.  Other parts raise the issue of whether an event can be modeled as something attached to a triple relating two (main?) entities involved in the event.
