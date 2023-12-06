@@ -156,7 +156,7 @@ Another problem is annotations that appear to override the meaning of links or n
 
 A third problem is that it is often convenient to directly annotate triples, as sort of a short-hand for a more correct but more complex representation.  The issue is how to permit this kind of short-hand without making it difficult to switch over to a better representation.  The ideal solution, of course, would be to allow both representations to exist simultaneously and not have to worry about which one was used when retrieving information.   Unfortunately, RDF is not sufficiently powerful to support the ideal situation and not even powerful enough to support one-way switching from the simple representation to the better one when required.
 
-### Summary
+### Analysis
 
 RDF allows for both simplistic and complex representation.  As quoted triples are mostly on the simplistic side they expand the number of ways that representations can change as more sophistication is required.  RDF does not provide support for switching from simplistic to complex representations and quoted triples expose more of this shortcoming.
 
