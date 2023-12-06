@@ -117,8 +117,20 @@ Status
 
 Example
 
+```
+adr:Event1  a schema:Event ; 
+    schema:location  adr:Place1 .
+
+<< adr:Event1 schema:location  adr:Place1 >>  prov:wasDerivedFrom  adr:Dataset#1, adr:Dataset#2 ;
+      prov:wasGeneratedBy [ a prov:Activity ;
+               prov:used adr:AssertionAlgorithm#1 ;
+               prov:endedAtTime "2023-09-20T20:00:00-04:00"^^xsd:dateTime ] .
+
+<< adr:Event1 schema:location  adr:Place2 >>  prov:wasDerivedFrom  adr:Dataset#3, adr:Dataset#4 .
+```
+
 Implications
-:
+: This is another provenance use case. It is unclear what version of transparency is desired and whether occurrences are needed.
 
 
 ### [Describing a Union of Changes to a Named Graph](https://github.com/w3c/rdf-ucr/wiki/Describing-a-Union-of-Changes-to-a-Named-Graph)
