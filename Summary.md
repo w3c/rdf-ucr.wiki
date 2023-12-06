@@ -173,3 +173,21 @@ Example
 
 Implications
 : This is similar but slightly different from provenance use cases.  Opacity is the opacity of the underlying semantics of quoted triples. Whether this is benefit depends on what transparency is wanted in the use case.
+
+### [RDF-Star for Talking About Multiple Triples at Once](https://github.com/w3c/rdf-ucr/wiki/RDF-Star-for-Talking-About-Multiple-Triples-at-Once)
+
+Status
+: Ready for consideration by working group
+
+Example
+
+```
+<< _:b1 :givenName "Alice" >> rdfg:subGraphOf _:d1 .
+<< _:b1 :familyName "Liddell" >> rdfg:subGraphOf _:d1 .
+<< _:b1 :birthDate "1852-05-04" >> rdfg:subGraphOf _:d1 .
+_:d1 dc:source <https://en.wikipedia.org/wiki/Alice_Liddell> ;
+  dc:date "2023-10-23" .
+```
+
+Implications
+: This is a variation on other use cases where information is associated with multiple triples.  This can be done in a number of ways.  With quoted triples a good way is to have a different stand-off relationship from a quoted triple to the group of triples.  Transparency probably depends on the needs of the underlying information.
