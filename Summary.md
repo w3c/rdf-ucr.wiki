@@ -96,6 +96,18 @@ _:s1 a wikibase:Statement  ;
 Implications
 : Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.  Wikidata allows multiple statements with the same subject, predicate, and object so information will be associated with occurrences of triples. 
 
+### [RDF‐star for Annotations as Miscellaneous Marginalia](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Annotations-as-Miscellaneous-Marginalia)
+
+Status
+: Ready for consideration by working group 
+
+Example
+
+<print> bibo:isbn "123" {| q:occurrence [ bf:status st:invalid ] ; bf:source [ :backCoverOf <print> ] |} .
+
+Implications
+: Some of this use case can be handled by creating occurrences of triples as a place to put annotations.  Other parts raise the issue of whether an event can be modeled as something attached to a triple relating two (main?) entities involved in the event.
+
 ### [RDF‐star for Artsdata.ca](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Artsdata.ca)
 
 Status
