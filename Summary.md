@@ -78,24 +78,6 @@ Implications
 : This is a provenance-like use case but one that asks for transparent treatment of quoted triples. It thus goes against the characterization of provenance as needing a semi-opaque treatment of quoted triples.  It is unclear whether provenance can be place directly on triples or whether there is a need for something like occurrences of triples.
 
 
-### [RDF-star for Wikidata](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Wikidata)
-
-Status
-: Ready for consideration by working group
-
-Example
-```
-_:s1 a wikibase:Statement  ;
-     rdfstar:occurence_of << wd:USA wd:president wd:JoeBiden >> ;
-     wikibase:rank wikibase:PreferredRank ;
-     wd:start_date "2021-01-20"^^xsd:dateTime ;
-     wd:predecessor wd:DonaldTrump ;
-     prov:wasDerivedFrom wdref:a_reference .
-```
-
-Implications
-: Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.  Wikidata allows multiple statements with the same subject, predicate, and object so information will be associated with occurrences of triples. 
-
 ### [RDF‐star for Annotations as Miscellaneous Marginalia](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Annotations-as-Miscellaneous-Marginalia)
 
 Status
@@ -131,6 +113,25 @@ adr:Event1  a schema:Event ;
 
 Implications
 : This is another provenance use case. It is unclear what version of transparency is desired and whether occurrences are needed.
+
+
+### [RDF-star for Wikidata](https://github.com/w3c/rdf-ucr/wiki/RDF%E2%80%90star-for-Wikidata)
+
+Status
+: Ready for consideration by working group
+
+Example
+```
+_:s1 a wikibase:Statement  ;
+     rdfstar:occurence_of << wd:USA wd:president wd:JoeBiden >> ;
+     wikibase:rank wikibase:PreferredRank ;
+     wd:start_date "2021-01-20"^^xsd:dateTime ;
+     wd:predecessor wd:DonaldTrump ;
+     prov:wasDerivedFrom wdref:a_reference .
+```
+
+Implications
+: Wikidata is transparent about literals and has no way of asserting object equality so has no preference on transparency of IRIs.  Wikidata allows multiple statements with the same subject, predicate, and object so information will be associated with occurrences of triples. 
 
 
 ### [Describing a Union of Changes to a Named Graph](https://github.com/w3c/rdf-ucr/wiki/Describing-a-Union-of-Changes-to-a-Named-Graph)
