@@ -161,9 +161,15 @@ Implications
 ### [Describing a Union of Changes to a Named Graph](https://github.com/w3c/rdf-ucr/wiki/Describing-a-Union-of-Changes-to-a-Named-Graph)
 
 Status
-: In progress
+: Ready for consideration by working group
 
 Example
 
+```
+<7d5d0d651caa> a :Text {| :statedIn <data?version=2> |} .
+<< <7d5d0d651caa> a :Work >> :statedIn <data?version=1> ; :retractedIn <data?version=2> .
+<< <7d5d0d651caa> :subject <semantics> >> :suggestedBy <classifyer> {| :statedIn <data?version=2> |} .
+```
+
 Implications
-:
+: This is similar but slightly different from provenance use cases.  Opacity is the opacity of the underlying semantics of quoted triples. Whether this is benefit depends on what transparency is wanted in the use case.
