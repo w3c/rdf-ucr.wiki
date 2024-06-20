@@ -14,7 +14,7 @@ r:47e1cf2
 ```
 
 **Implications:**
-This use case requires complete opaqueness, including for blank nodes, as blank nodes in the commit deltas refer to specific blank nodes in a graph.  There does not appear to be a need for multiple occurrences of the same triple.  It is unclear which version of transparency is best here.
+This use case requires complete opaqueness, including for blank nodes, as blank nodes in the commit deltas refer to specific blank nodes in a graph.  There does not appear to be a need for multiple occurrences of the same triple. 
 
 
 ### [RDF-star for CIDOC-CRM events](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-CIDOC-CRM-events)
