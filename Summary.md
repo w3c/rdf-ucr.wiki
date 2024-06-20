@@ -34,7 +34,7 @@ Ready for consideration by working group
 Events are semantic entities, so this use case requires complete transparency.  There can be two events with the same base triple, so unique quoted triples cannot be used directly, requiring occurrences of triples to be used instead.
 
 
-### [RDF star for labelled property graphs](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-labelled-property-graphs)
+### [RDF star for labelled property graphs](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-labelled-property-graphs) (LPGs)
 
 **Status:**
 Ready for consideration by working group
