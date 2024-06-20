@@ -1,3 +1,6 @@
+Almost all of these use cases work best with transparent triple terms and should not directly connect to the terms themselves but use some mechanism to set up an occurrence of a triple term.  Some of these are somewhat agnostic as far as IRI transparency goes as they don't have the expressed need to handle multiple IRIs that denote the same entity.  The first use case (commit deltas) involves recording actual triples and so requires complete opacity, including for blank nodes.  The use case about triple origin is about an extension to SPARQL and doesn't have implications for RDF itself.
+
+
 ### [RDF star for recording commit deltas to an RDF graph](https://github.com/w3c/rdf-ucr/wiki/RDF-star-for-recording-commit-deltas-to-an-RDF-graph)
 
 **Status:**
